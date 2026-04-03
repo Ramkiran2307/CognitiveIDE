@@ -1,2 +1,92 @@
-# CognitiveIDE
+# AI-Powered Hardware Assistant
+
+## Project Details
+
+Welcome to the **AI-Powered Hardware Assistant**
+
 This project is a full-stack, real-time intelligent hardware wiring assistant designed to support Microcontrollers assembling. It helps makers, students, and engineers build hardware projects rapidly by integrating AI with real-time physical connection detection.
+
+### Key Features
+* **AI-Driven Project Generation:** Describe your hardware idea in natural language, and the Node.js backend interfaces with the AI to instantly generate the necessary sketch code, a comprehensive wiring map, and explanations.
+* **Real-Time Wiring Detection:** A specialized hardware-scanning sketch runs on your Microcontroller, continually reading physical connections (via serial port at baud rates like 9600 or 115200) and broadcasting updates over WebSockets to the frontend.
+* **Interactive Visual Interface:** A React-based UI (powered by Vite and React-Konva) provides a dynamic, visual canvas that mirrors your physical breadboard and microcontroller. It provides immediate visual feedback (e.g., green/red status indicators) on the pins you wire up in real life.
+* **Live Problem Correction:** As you wire the components, the system tracks any deviations from the AI's intended wiring map and provides real-time correction messages in a chat panel to help debug your circuit.
+
+---
+
+## Setup Instructions
+
+### Prerequisites
+* **Node.js**: v18.0.0 or higher.
+* **Hardware**: An Arduino or ESP32 board, along with basic components (sensors, wires).
+* **Arduino IDE**: To flash the physical pin-scanning sketches to your microcontroller.
+* **API Key**: Needed for the AI generative features.
+
+### 1. Backend Setup (Node.js/Express)
+1. Navigate to the root directory of the project.
+2. Install the backend dependencies:
+   ```bash
+   npm install
+   ```
+3. Set your API key by creating a `.env` file in the root folder with the following configuration:
+   ```env
+   API_KEY=your_api_key_here
+   MODEL=your_model
+   PORT=3000
+   ```
+4. Start the backend development server:
+   ```bash
+   npm run dev
+   ```
+
+### 2. Frontend Setup (React/Vite)
+1. Open a new terminal and navigate to the `client` directory:
+   ```bash
+   cd client
+   ```
+2. Install the frontend dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the Vite development server:
+   ```bash
+   npm run dev
+   ```
+
+### 3. Hardware Setup 
+1. Depending on your connected microcontroller, navigate to the directories present in the project root.
+2. Open the respective sketch using the Arduino IDE.
+3. Configure the Arduino IDE to target your specific board model and COM port.
+4. Flash the sketch to the board. Keep the device plugged in via USB so the local backend can monitor its Serial telemetry.
+
+---
+
+## Technical Stack
+* **Frontend**: React 19, Vite, React-Konva (for canvas manipulation), Tailwind CSS/Custom styles.
+* **Backend**: Node.js, Express, `serialport` for hardware communication, `ws` for live WebSockets.
+* **Hardware Interfacing**: C++ (Arduino Core) scanning dynamic pin states.
+* **AI Provider**: HuggingFace API models
+
+---
+
+## Project Structure
+```text
+├── client/                 # React Vite frontend application
+├── microcontroller_name/   # Pin-scanning microcontroller sketches
+├── routes/                 # Express API routes (e.g., generate.js)
+├── services/               # Services for LLM and Serial hardware tasks
+├── server.js               # Node.js backend entry point & WebSocket server
+├── package.json            # Backend dependencies
+└── README.md               # Project documentation
+```
+
+---
+
+## Point of Contact
+
+For questions, collaborations:
+
+* **Name**: Ramkiran (Update with full name and team details if needed)
+* **Email / Phone**: ramkiran.urk@gmail.com
+
+*We hope this tool empowers the next generation of hardware innovators! Happy building!*
