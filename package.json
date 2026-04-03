@@ -1,0 +1,26 @@
+{
+  "name": "arduino-assistant-backend",
+  "version": "1.0.0",
+  "description": "Groq-powered Arduino assistant backend that generates code, wiring maps, and explanations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "groq-sdk": "^1.1.2",
+    "serialport": "^13.0.0",
+    "ws": "^8.20.0"
+  },
+  "keywords": [
+    "arduino",
+    "hugging-face",
+    "llm",
+    "embedded-systems"
+  ],
+  "license": "MIT"
+}

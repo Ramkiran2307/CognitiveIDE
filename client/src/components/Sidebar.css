@@ -1,0 +1,66 @@
+.sidebar {
+  background-color: var(--bg-secondary);
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 0;
+  height: 100%;
+  min-height: 0;
+  z-index: 10;
+  box-shadow: 2px 0 20px rgba(0,0,0,0.5);
+}
+
+.sidebar-logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--accent);
+  margin-bottom: 32px;
+  letter-spacing: 2px;
+}
+
+.boards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  align-items: center;
+  min-width: max-content;
+}
+
+.board-thumbnail {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  background-color: var(--bg-primary);
+  border: 2px solid transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  overflow: hidden;
+  padding: 4px;
+}
+
+.board-thumbnail img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.board-thumbnail-tall img {
+  max-height: 108%;
+}
+
+.board-thumbnail:hover {
+  border-color: var(--border-color);
+  background-color: var(--bg-tertiary);
+}
+
+.board-thumbnail.active {
+  border-color: var(--accent);
+  background-color: rgba(0, 240, 255, 0.05);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.3), inset 0 0 10px rgba(0, 240, 255, 0.1);
+}
