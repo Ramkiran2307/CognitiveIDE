@@ -82,11 +82,11 @@ This project is a full-stack, real-time intelligent hardware wiring assistant de
 
 ---
 
-For questions, collaborations, or hackathon judging support:
+## Point of Contact
 
-* **Name**: Ramki (Update with full name and team details if needed)
-* **Hackathon**: JNTUH Hackathon 1
-* **Email / Phone**: [Enter Email Here] / [Enter Contact Info Here]
-* **GitHub**: [Link to Repository]
+For questions, collaborations:
+
+* **Name**: U Ram kiran 
+* **Email / Phone**: ramkiran.urk@gmail.com
 
 *We hope this tool empowers the next generation of hardware innovators! Happy building!*
