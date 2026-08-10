@@ -90,3 +90,7 @@ For questions, collaborations:
 * **Email / Phone**: ramkiran.urk@gmail.com
 
 *We hope this tool empowers the next generation of hardware innovators! Happy building!*
+
+
+https://github.com/user-attachments/assets/a9d64f8b-56d0-436b-8193-aea007e46a44
+
